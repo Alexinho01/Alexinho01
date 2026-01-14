@@ -8,8 +8,8 @@
 
 <h2> // About me </h2>
 
-- 👨‍💻 Backend Developer (Becario) en el Equipo Puerto de EPSA.
-- 🎓 Estudiante de Ingeniería Civil Informática, apasionado por la resolución de problemas mediante el software.
+- 👨‍💻 Backend Developer (Becario) en Indra Company.
+- 🎓 Estudiante de Ingeniería Civil Informática.
 - 🚀 Formándome para ser Full Stack Developer, con experiencia práctica en Java (Spring Boot) y Angular.
 
 <h2>  // Skills  </h2>
